@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Pedras Beira Rio II — Pedras ornamentais, mármores e quartzitos</title>
+    <meta name="description" content="Pedras ornamentais, mármores, quartzitos e revestimentos naturais selecionados para projetos residenciais e comerciais de alto padrão." />
+    <meta name="theme-color" content="#161614" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Pedras Beira Rio II" />
+    <meta property="og:title" content="Pedras Beira Rio II — Pedras ornamentais, mármores e quartzitos" />
+    <meta property="og:description" content="Pedras extraordinárias para espaços que transcendem o convencional." />
+    <meta property="og:image" content="/images/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preload" as="image" href="images/editorial/hero.webp" type="image/webp" fetchpriority="high" />
+    <style>
+      html { background: #161614; }
+      #boot { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: #161614; z-index: 200; transition: opacity .8s ease; }
+      #boot span { width: 64px; height: 1px; background: rgba(237,232,223,.15); overflow: hidden; position: relative; }
+      #boot span::after { content: ''; position: absolute; inset: 0; background: #A58B60; animation: b 1.4s cubic-bezier(.65,0,.35,1) infinite; transform-origin: left; }
+      @keyframes b { 0% { transform: scaleX(0) } 50% { transform: scaleX(1); transform-origin: left } 50.1% { transform-origin: right } 100% { transform: scaleX(0); transform-origin: right } }
+    </style>
+  </head>
+  <body>
+    <div id="boot" aria-hidden="true"><span></span></div>
+    <div id="root"></div>
+    <noscript>Ative o JavaScript para visualizar o site da Pedras Beira Rio II.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      window.addEventListener('load', function () {
+        var b = document.getElementById('boot'); if (!b) return
+        b.style.opacity = '0'; setTimeout(function () { b.remove() }, 900)
+      })
+    </script>
+  </body>
+</html>
